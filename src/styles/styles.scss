@@ -1,8 +1,8 @@
-@import "base/reset";
-@import "base/variables";
-@import "base/utility";
-@import "components/form";
-@import "components/button";
+@use "base/reset";
+@use "base/variables";
+@use "base/utility";
+@use "components/form";
+@use "components/button";
 
 * {
     box-sizing: border-box;
