@@ -37,7 +37,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["jsdom", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:31.3.0"],\
             ["react", "npm:19.3.1"],\
             ["react-dom", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:19.3.1"],\
-            ["sass", "npm:2.3.0"],\
             ["vite", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:8.4.6"],\
             ["vitest", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:5.1.2"]\
           ],\
@@ -163,150 +162,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@oxc-project-types-npm-0.164.0-703be23994-22ab1afc98.zip/node_modules/@oxc-project/types/",\
           "packageDependencies": [\
             ["@oxc-project/types", "npm:0.164.0"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-npm-2.5.6-aac795b349/node_modules/@parcel/watcher/",\
-          "packageDependencies": [\
-            ["@parcel/watcher", "npm:2.5.6"],\
-            ["@parcel/watcher-android-arm64", "npm:2.5.6"],\
-            ["@parcel/watcher-darwin-arm64", "npm:2.5.6"],\
-            ["@parcel/watcher-darwin-x64", "npm:2.5.6"],\
-            ["@parcel/watcher-freebsd-x64", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-arm-glibc", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-arm-musl", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-arm64-glibc", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-arm64-musl", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-x64-glibc", "npm:2.5.6"],\
-            ["@parcel/watcher-linux-x64-musl", "npm:2.5.6"],\
-            ["@parcel/watcher-win32-arm64", "npm:2.5.6"],\
-            ["@parcel/watcher-win32-ia32", "npm:2.5.6"],\
-            ["@parcel/watcher-win32-x64", "npm:2.5.6"],\
-            ["detect-libc", "npm:2.1.2"],\
-            ["is-glob", "npm:4.0.3"],\
-            ["node-addon-api", "npm:7.1.1"],\
-            ["node-gyp", "npm:12.2.0"],\
-            ["picomatch", "npm:4.0.3"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-android-arm64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-android-arm64-npm-2.5.6-3af976e716/node_modules/@parcel/watcher-android-arm64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-android-arm64", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-darwin-arm64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-darwin-arm64-npm-2.5.6-12ffeb78ea/node_modules/@parcel/watcher-darwin-arm64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-darwin-arm64", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-darwin-x64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-darwin-x64-npm-2.5.6-a1f8899512/node_modules/@parcel/watcher-darwin-x64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-darwin-x64", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-freebsd-x64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-freebsd-x64-npm-2.5.6-ec01b811f2/node_modules/@parcel/watcher-freebsd-x64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-freebsd-x64", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-arm-glibc", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm-glibc-npm-2.5.6-757fc05ca9/node_modules/@parcel/watcher-linux-arm-glibc/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-arm-glibc", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-arm-musl", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm-musl-npm-2.5.6-250e1ed4c3/node_modules/@parcel/watcher-linux-arm-musl/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-arm-musl", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-arm64-glibc", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm64-glibc-npm-2.5.6-975ed11a63/node_modules/@parcel/watcher-linux-arm64-glibc/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-arm64-glibc", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-arm64-musl", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm64-musl-npm-2.5.6-26220f5490/node_modules/@parcel/watcher-linux-arm64-musl/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-arm64-musl", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-x64-glibc", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-x64-glibc-npm-2.5.6-0ea9becf86/node_modules/@parcel/watcher-linux-x64-glibc/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-x64-glibc", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-linux-x64-musl", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-x64-musl-npm-2.5.6-9e855c68ef/node_modules/@parcel/watcher-linux-x64-musl/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-linux-x64-musl", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-win32-arm64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-arm64-npm-2.5.6-51d6df1f44/node_modules/@parcel/watcher-win32-arm64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-win32-arm64", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-win32-ia32", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-ia32-npm-2.5.6-0b11b69b4f/node_modules/@parcel/watcher-win32-ia32/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-win32-ia32", "npm:2.5.6"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["@parcel/watcher-win32-x64", [\
-        ["npm:2.5.6", {\
-          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-x64-npm-2.5.6-08d55e6e54/node_modules/@parcel/watcher-win32-x64/",\
-          "packageDependencies": [\
-            ["@parcel/watcher-win32-x64", "npm:2.5.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -834,16 +689,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
-      ["chokidar", [\
-        ["npm:5.0.0", {\
-          "packageLocation": "./.yarn/cache/chokidar-npm-5.0.0-2f70d31c86-48c0d510d8.zip/node_modules/chokidar/",\
-          "packageDependencies": [\
-            ["chokidar", "npm:5.0.0"],\
-            ["readdirp", "npm:5.1.1"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
       ["chownr", [\
         ["npm:3.0.0", {\
           "packageLocation": "./.yarn/cache/chownr-npm-3.0.0-5275e85d25-fd73a4bab4.zip/node_modules/chownr/",\
@@ -1141,15 +986,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
-      ["immutable", [\
-        ["npm:5.1.5", {\
-          "packageLocation": "./.yarn/cache/immutable-npm-5.1.5-65d37ab8d3-6aa0ed4ba7.zip/node_modules/immutable/",\
-          "packageDependencies": [\
-            ["immutable", "npm:5.1.5"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
       ["imurmurhash", [\
         ["npm:0.1.4", {\
           "packageLocation": "./.yarn/cache/imurmurhash-npm-0.1.4-610c5068a0-7cae75c8cd.zip/node_modules/imurmurhash/",\
@@ -1202,25 +1038,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/is-decimal-npm-2.0.1-828eaaadd3-97132de7ac.zip/node_modules/is-decimal/",\
           "packageDependencies": [\
             ["is-decimal", "npm:2.0.1"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["is-extglob", [\
-        ["npm:2.1.1", {\
-          "packageLocation": "./.yarn/cache/is-extglob-npm-2.1.1-0870ea68b5-df033653d0.zip/node_modules/is-extglob/",\
-          "packageDependencies": [\
-            ["is-extglob", "npm:2.1.1"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["is-glob", [\
-        ["npm:4.0.3", {\
-          "packageLocation": "./.yarn/cache/is-glob-npm-4.0.3-cb87bf1bdb-d381c1319f.zip/node_modules/is-glob/",\
-          "packageDependencies": [\
-            ["is-glob", "npm:4.0.3"],\
-            ["is-extglob", "npm:2.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1594,16 +1411,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
-      ["node-addon-api", [\
-        ["npm:7.1.1", {\
-          "packageLocation": "./.yarn/unplugged/node-addon-api-npm-7.1.1-bfb302df19/node_modules/node-addon-api/",\
-          "packageDependencies": [\
-            ["node-addon-api", "npm:7.1.1"],\
-            ["node-gyp", "npm:12.2.0"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
       ["node-gyp", [\
         ["npm:12.2.0", {\
           "packageLocation": "./.yarn/unplugged/node-gyp-npm-12.2.0-11f8fe84f1/node_modules/node-gyp/",\
@@ -1665,7 +1472,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["jsdom", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:31.3.0"],\
             ["react", "npm:19.3.1"],\
             ["react-dom", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:19.3.1"],\
-            ["sass", "npm:2.3.0"],\
             ["vite", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:8.4.6"],\
             ["vitest", "virtual:df59b10d34b137bf20cfc5aec750adbbdba3bc8e94d55c3dbe43d6f4f135c332ae528127fb2e98b39aa5181ff6616599d54b7d8ffc442187dc08241125215ccf#npm:5.1.2"]\
           ],\
@@ -1799,15 +1605,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
-      ["readdirp", [\
-        ["npm:5.1.1", {\
-          "packageLocation": "./.yarn/cache/readdirp-npm-5.1.1-b7e741d672-0444f42c71.zip/node_modules/readdirp/",\
-          "packageDependencies": [\
-            ["readdirp", "npm:5.1.1"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
       ["redent", [\
         ["npm:3.0.0", {\
           "packageLocation": "./.yarn/cache/redent-npm-3.0.0-31892f4906-fa1ef20404.zip/node_modules/redent/",\
@@ -1869,19 +1666,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/safer-buffer-npm-2.1.2-8d5c0b705e-cab8f25ae6.zip/node_modules/safer-buffer/",\
           "packageDependencies": [\
             ["safer-buffer", "npm:2.1.2"]\
-          ],\
-          "linkType": "HARD"\
-        }]\
-      ]],\
-      ["sass", [\
-        ["npm:2.3.0", {\
-          "packageLocation": "./.yarn/cache/sass-npm-2.3.0-6948b47154-c7e9bd9771.zip/node_modules/sass/",\
-          "packageDependencies": [\
-            ["sass", "npm:2.3.0"],\
-            ["@parcel/watcher", "npm:2.5.6"],\
-            ["chokidar", "npm:5.0.0"],\
-            ["immutable", "npm:5.1.5"],\
-            ["source-map-js", "npm:1.2.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1959,13 +1743,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["source-map-js", [\
-        ["npm:1.2.1", {\
-          "packageLocation": "./.yarn/cache/source-map-js-npm-1.2.1-b9a47d7e1a-4eb0cd997c.zip/node_modules/source-map-js/",\
-          "packageDependencies": [\
-            ["source-map-js", "npm:1.2.1"]\
-          ],\
-          "linkType": "HARD"\
-        }],\
         ["npm:1.3.0", {\
           "packageLocation": "./.yarn/cache/source-map-js-npm-1.3.0-4d9ef193cc-a11469ba7e.zip/node_modules/source-map-js/",\
           "packageDependencies": [\
@@ -2175,7 +1952,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["picomatch", "npm:4.0.7"],\
             ["postcss", "npm:8.5.35"],\
             ["rolldown", "npm:1.6.0"],\
-            ["sass", "npm:2.3.0"],\
+            ["sass", null],\
             ["sass-embedded", null],\
             ["stylus", null],\
             ["sugarss", null],\
